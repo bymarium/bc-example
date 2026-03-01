@@ -1,0 +1,14 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: BancolombiaRabbitMQ
+app:
+  async:
+    rabbitmq:
+      enabled: true
+      app-id: BancolombiaRabbitMQ
+      host: localhost
+      port: 5672
+      username: guest
+      password: guest
